@@ -11,17 +11,15 @@ Creating a resource is done by using the functions that start with the verb `New
 ```posh
 $body = @{
     data = @{
-        @{
-            type = 'organizations'
-            attributes = @{
-                name = '' #required
-                description = ''
-                organization_type_id = ''
-                organization_status_id = ''
-                quick_notes = ''
-                alert = ''
-                short_name = ''
-            }
+        type = 'organizations'
+        attributes = @{
+            name = '' #required
+            description = ''
+            organization_type_id = ''
+            organization_status_id = ''
+            quick_notes = ''
+            alert = ''
+            short_name = ''
         }
     }
 }
@@ -32,15 +30,13 @@ In the above code block, `@{ ... }` represents a hash table, which consists of k
 ```posh
 $body = @{
     data = @{
-        @{
-            type = 'organizations'
-            attributes = @{
-                name = 'Happy Frog' #required
-                description = 'This is a description for Happy Frog'
-                quick_notes = 'These are quick notes!'
-                alert = 'Alert! This client operates 24/7, please schedule maintenance windows.'
-                short_name = 'HAPPY'
-            }
+        type = 'organizations'
+        attributes = @{
+            name = 'Happy Frog' #required
+            description = 'This is a description for Happy Frog'
+            quick_notes = 'These are quick notes!'
+            alert = 'Alert! This client operates 24/7, please schedule maintenance windows.'
+            short_name = 'HAPPY'
         }
     }
 }
@@ -72,13 +68,11 @@ Updating an existing resource is much like creating one -- you fill out the desi
 ```posh
 $body = @{
     data = @{
-        @{
-            type = 'organizations'
-            attributes = @{
-                name = 'Happy Frog, Inc.'
-                description = 'The description has changed'
-                quick_notes = 'Concise quick notes will be updated via the API.'
-            }
+        type = 'organizations'
+        attributes = @{
+            name = 'Happy Frog, Inc.'
+            description = 'The description has changed'
+            quick_notes = 'Concise quick notes will be updated via the API.'
         }
     }
 }
